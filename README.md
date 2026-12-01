@@ -14,12 +14,12 @@ Clique no ícone (:dart:) para acessar o projeto. / Click the icon (:dart:) to a
 
 **Academic / Scientific**
 
-| Instituição                                           | Formação                                                                                                                                                                                                                       | Conclusão |
-|:-----------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------:|
-| E. E. "Maria Cruz Pimentel"                           | Ensino Médio                                                                                                                                                                                                                   | 2002      |
-| Escola Técnica Estadual "Professor Fausto Mazzola"    | Nível Técnico em Informática para Internet  (Desenvolvimento Web)  [:scroll:](https://github.com/viniciuskurt/Certificados/blob/master/Certificado%20Centro%20Paula%20Souza%20-%20Tecnico%20Informatica%20para%20Internet.pdf) | 2016      |
-| Universidade Virtual do Estado de São Paulo - Univesp | Bacharelado em Tecnologia da Informação com Ênfase em Análise de Dados [:scroll:](https://github.com/viniciuskurt/Certificados/blob/master/Diploma%20Univesp%20-Bacharel%20TI-%20enfase%20analise%20dados.pdf)                 | 2025      |
-| Universidade Virtual do Estado de São Paulo - Univesp | Bacharelado em Ciência de Dados (Em processo...)                                                                                                                                                                               | 2026      |
+|                      Instituição                      |                           Formação                           | Conclusão |
+| :---------------------------------------------------: | :----------------------------------------------------------: | :-------: |
+|              E. E. "Maria Cruz Pimentel"              |                         Ensino Médio                         |   2002    |
+|  Escola Técnica Estadual "Professor Fausto Mazzola"   | Nível Técnico em Informática para Internet  (Desenvolvimento Web)  [:scroll:](https://github.com/viniciuskurt/Certificados/blob/master/Certificado%20Centro%20Paula%20Souza%20-%20Tecnico%20Informatica%20para%20Internet.pdf) |   2016    |
+| Universidade Virtual do Estado de São Paulo - Univesp | Bacharelado em Tecnologia da Informação com Ênfase em Análise de Dados [:scroll:](https://github.com/viniciuskurt/Certificados/blob/master/Diploma%20Univesp%20-Bacharel%20TI-%20enfase%20analise%20dados.pdf) |   2025    |
+| Universidade Virtual do Estado de São Paulo - Univesp | Bacharelado em Ciência de Dados  [:scroll:](https://github.com/viniciuskurt/Certificados/blob/master/Diploma%20Univesp%20-Bacharelado%20em%20Ciência%20de%20Dados.pdf) |   2026    |
 
 ## 🎓 Cursos
 
